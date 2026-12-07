@@ -1,0 +1,8 @@
+{
+  "name": "مزون فلورا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی مزون فلورا— فروش انواع پوشاک زنانه و دخترانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

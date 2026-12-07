@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FBF8F5"/>
+  <defs>
+    <linearGradient id="pantGrad" x1="200" y1="54" x2="200" y2="352" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E2B32"/>
+      <stop offset="100%" stop-color="#27181E"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="356" rx="92" ry="10" fill="#E6DAD7"/>
+  <!-- High waist trousers -->
+  <path d="M142 54 L258 54 L276 346 L212 346 L200 164 L188 346 L124 346 Z" fill="url(#pantGrad)"/>
+  <!-- Waistband & belt loops -->
+  <rect x="142" y="54" width="116" height="22" rx="3" fill="#4D363E"/>
+  <rect x="164" y="53" width="6" height="24" rx="2" fill="#2E1E24"/>
+  <rect x="230" y="53" width="6" height="24" rx="2" fill="#2E1E24"/>
+  <circle cx="200" cy="65" r="4" fill="#D8C2B8"/>
+  <!-- Center tailored creases -->
+  <path d="M169 92 L156 340" stroke="#5F4750" stroke-width="2" stroke-linecap="round"/>
+  <path d="M231 92 L244 340" stroke="#5F4750" stroke-width="2" stroke-linecap="round"/>
+  <!-- Front pleats -->
+  <path d="M158 76 L154 118" stroke="#1E1116" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M242 76 L246 118" stroke="#1E1116" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

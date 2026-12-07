@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FBF8F5"/>
+  <defs>
+    <linearGradient id="skirtGrad" x1="200" y1="68" x2="200" y2="345" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4959F"/>
+      <stop offset="55%" stop-color="#BA6B7B"/>
+      <stop offset="100%" stop-color="#9A495A"/>
+    </linearGradient>
+    <linearGradient id="bandGrad" x1="145" y1="68" x2="255" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8F3C4E"/>
+      <stop offset="100%" stop-color="#A84E61"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft studio shadow -->
+  <ellipse cx="200" cy="352" rx="108" ry="12" fill="#E8DAD7"/>
+  <!-- Waistband -->
+  <rect x="148" y="64" width="104" height="20" rx="4" fill="url(#bandGrad)"/>
+  <line x1="152" y1="74" x2="248" y2="74" stroke="#F6E5E8" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
+  <!-- Pleated midi skirt body -->
+  <path d="M148 84 L252 84 L312 330 C272 342 238 345 200 345 C162 345 128 342 88 330 Z" fill="url(#skirtGrad)"/>
+  <!-- Crisp vertical pleats -->
+  <path d="M158 84 L112 335" stroke="#853547" stroke-width="2" opacity="0.55"/>
+  <path d="M168 84 L136 339" stroke="#F8E9EC" stroke-width="2" opacity="0.45"/>
+  <path d="M179 84 L161 343" stroke="#853547" stroke-width="2" opacity="0.55"/>
+  <path d="M189 84 L181 344" stroke="#F8E9EC" stroke-width="2" opacity="0.45"/>
+  <path d="M200 84 L200 345" stroke="#853547" stroke-width="2" opacity="0.55"/>
+  <path d="M211 84 L219 344" stroke="#F8E9EC" stroke-width="2" opacity="0.45"/>
+  <path d="M221 84 L239 343" stroke="#853547" stroke-width="2" opacity="0.55"/>
+  <path d="M232 84 L264 339" stroke="#F8E9EC" stroke-width="2" opacity="0.45"/>
+  <path d="M242 84 L288 335" stroke="#853547" stroke-width="2" opacity="0.55"/>
+</svg>

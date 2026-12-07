@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FBF8F5"/>
+  <defs>
+    <linearGradient id="jacketGrad" x1="200" y1="66" x2="200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFE7E2"/>
+      <stop offset="100%" stop-color="#DFD2CA"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="336" rx="100" ry="11" fill="#E8DDD9"/>
+  <!-- Sleeves -->
+  <path d="M132 82 L84 112 L72 268 L106 274 L124 146 Z" fill="#E2D6CE" stroke="#CBB9B0" stroke-width="1.5"/>
+  <path d="M268 82 L316 112 L328 268 L294 274 L276 146 Z" fill="#E2D6CE" stroke="#CBB9B0" stroke-width="1.5"/>
+  <!-- Cropped tweed/boucle jacket body -->
+  <path d="M132 82 L172 72 L200 104 L228 72 L268 82 L276 296 L124 296 Z" fill="url(#jacketGrad)" stroke="#CBB9B0" stroke-width="1.5"/>
+  <!-- Contrast rose-mauve trim -->
+  <path d="M172 72 L200 104 L228 72" stroke="#B35057" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="200" y1="104" x2="200" y2="296" stroke="#B35057" stroke-width="3"/>
+  <line x1="124" y1="294" x2="276" y2="294" stroke="#B35057" stroke-width="3.5"/>
+  <!-- Pockets -->
+  <rect x="142" y="216" width="40" height="32" rx="4" fill="#E8DDD6" stroke="#B35057" stroke-width="2"/>
+  <rect x="218" y="216" width="40" height="32" rx="4" fill="#E8DDD6" stroke="#B35057" stroke-width="2"/>
+  <!-- Pearl gold buttons -->
+  <circle cx="200" cy="142" r="5" fill="#C99B6B" stroke="#8C6239" stroke-width="1"/>
+  <circle cx="200" cy="186" r="5" fill="#C99B6B" stroke="#8C6239" stroke-width="1"/>
+  <circle cx="200" cy="230" r="5" fill="#C99B6B" stroke="#8C6239" stroke-width="1"/>
+  <circle cx="200" cy="272" r="5" fill="#C99B6B" stroke="#8C6239" stroke-width="1"/>
+</svg>

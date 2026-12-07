@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FBF8F5"/>
+  <defs>
+    <linearGradient id="scarfGrad" x1="90" y1="80" x2="310" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5E4E7"/>
+      <stop offset="50%" stop-color="#D99CA7"/>
+      <stop offset="100%" stop-color="#B05769"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="342" rx="95" ry="11" fill="#E9DCD9"/>
+  <!-- Flowing draped silk scarf -->
+  <path d="M140 82 C160 66 240 66 260 82 C292 108 296 170 278 242 L262 326 C244 316 228 328 214 318 L208 214 C194 218 182 214 176 212 L166 322 C148 332 132 320 116 326 L124 226 C104 166 112 104 140 82 Z" fill="url(#scarfGrad)"/>
+  <!-- Soft silk fold lines -->
+  <path d="M162 94 C150 144 148 205 144 304" stroke="#FFFFFF" stroke-width="2" opacity="0.45" stroke-linecap="round"/>
+  <path d="M236 96 C252 146 254 206 248 308" stroke="#7A2D3D" stroke-width="2" opacity="0.28" stroke-linecap="round"/>
+  <!-- Delicate botanical petal motif -->
+  <path d="M200 118 C210 130 210 146 200 156 C190 146 190 130 200 118 Z" fill="#FFF7F8" opacity="0.65"/>
+  <path d="M178 138 C192 134 206 142 208 152 C194 156 180 148 178 138 Z" fill="#FFF7F8" opacity="0.5"/>
+  <path d="M222 138 C208 134 194 142 192 152 C206 156 220 148 222 138 Z" fill="#FFF7F8" opacity="0.5"/>
+</svg>
